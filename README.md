@@ -1,24 +1,51 @@
-<p align="center">
-  <b>Русский</b> · <a href="README.en.md">English</a>
-</p>
+<p align="center"><b>Русский</b> · <a href="README.en.md">English</a></p>
+<p align="center"><img src="media/1.0/app.png" width="92" alt="SubsTrack"></p>
 
-<p align="center">
-  <img src="media/app-icon.png" alt="SubsTrack" width="144" />
-</p>
+# SubsTrack
 
-<h1 align="center">SubsTrack</h1>
+В одном календаре видно, что уже оплачено, сколько осталось до конца месяца и какие подписки скоро продлятся. Добавляйте связь, аренду серверов, стриминги и другие регулярные расходы. Карта и доступ к банковскому счёту не нужны.
 
-<p align="center">
-  Трекер подписок, платежей и напоминаний для Android и веба.
-</p>
+**[Скачать APK для Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.0/SubsTrack-1.0.0-sideload.apk)** · [Последний релиз](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Открыть веб-версию](https://substrack.top/) · [Поддержка](https://substrack.top/support)
 
-<p align="center">
-  <a href="https://substrack.top"><b>Открыть сайт</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/svllvsxprod/substrack-releases/releases/latest"><b>Скачать APK</b></a>
-  &nbsp;·&nbsp;
-  <a href="#установка"><b>Установка</b></a>
-</p>
+| Сегодня | Подписки | Расходы |
+|:---:|:---:|:---:|
+| ![Оплаты за месяц](media/1.0/android-today.png) | ![Сервисы и аккаунты](media/1.0/android-subscriptions.png) | ![Расходы по стоимости](media/1.0/android-expenses.png) |
+
+## Что умеет приложение
+
+- Показывает оплаченные, просроченные и предстоящие платежи. У нескольких подписок на один сервис могут быть разные аккаунты.
+- Различает оплату в конкретное число месяца, каждые 30 дней, через другой интервал и раз в год.
+- Учитывает предоплату по акции. Например, 1 990 ₽ за пять месяцев попадут в расходы один раз. Обычный тариф сохранится.
+- Показывает исходные цены и пересчитывает итог в выбранную валюту по справочному курсу.
+- Напоминает об оплате в 10 утра по вашему времени, если включить уведомления.
+- Синхронизирует список между устройствами. Войдите с Apple или Google. Второй способ можно привязать в настройках уже открытого аккаунта.
+- Позволяет перенести список подписок файлом JSON. История оплат в файл не входит.
+
+## Установка и обновления
+
+Скачайте APK из [Releases](https://github.com/svllvsxprod/substrack-releases/releases/latest), откройте файл и подтвердите установку. Если на устройстве уже есть предыдущая версия, установите новую поверх неё. При переходе с 0.1.x потребуется вручную скачать APK и войти через Google или Apple. Вход через Telegram и GitHub больше не поддерживается.
+
+Начиная с 1.0.0 приложение при открытии проверяет стабильные выпуски на GitHub и предлагает обновление. Проверить вручную можно в меню или на экране входа. После загрузки SubsTrack сверит контрольную сумму и подпись. Android запросит подтверждение установки. Если система попросит разрешить установку из этого источника, после выбора вернитесь в приложение и нажмите «Установить».
+
+## В браузере
+
+[Попробуйте пример без входа](https://substrack.top/). Веб-версию можно добавить на домашний экран.
+
+![Платежи и календарь в браузере](media/1.0/web-desktop.png)
+
+<details><summary>iPhone, мобильный браузер и iPad</summary>
+
+| iPhone | Мобильный браузер |
+|:---:|:---:|
+| ![iPhone](media/1.0/ios.png) | ![Веб](media/1.0/web-mobile.png) |
+
+![Календарь на iPad](media/1.0/ipad.png)
+
+</details>
+
+Снимки сделаны на демонстрационных данных. В этом репозитории публикуются сборки Android. Оформление оплаты в трекере не списывает деньги и не продлевает услугу у поставщика.
+
+[Что нового](RELEASE_NOTES.md) · [Конфиденциальность](https://substrack.top/privacy) · [Условия](https://substrack.top/terms) · [Сообщить о проблеме](https://github.com/svllvsxprod/substrack-releases/issues)
 
 <table align="center">
   <tr>
@@ -37,101 +64,3 @@
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img alt="Android 7+" src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white">
-  <img alt="Web" src="https://img.shields.io/badge/Web-substrack.top-2F6DF6?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white">
-  <img alt="RU and EN" src="https://img.shields.io/badge/locales-RU_%C2%B7_EN-7657F6?style=for-the-badge">
-  <img alt="Release 0.1.12" src="https://img.shields.io/badge/release-0.1.12-18A66A?style=for-the-badge">
-</p>
-
-## О приложении
-
-SubsTrack хранит список регулярных расходов и показывает, что уже оплачено, что ожидает оплаты, что пропущено и что просрочено. У одного сервиса можно вести несколько подписок с разными аккаунтами, ценами и периодами.
-
-Сайт и Android-приложение работают с одним аккаунтом. Интерфейс поддерживает русский и английский языки, светлую и тёмную темы.
-
-## Возможности
-
-- Главный экран с ближайшими списаниями и состоянием платежей за месяц.
-- Календарь платежей и переход между месяцами.
-- Подписки с аккаунтами, категориями, заметками, доменами и иконками сервисов.
-- Несколько подписок на один сервис без потери визуальной различимости.
-- Ежемесячные, ежегодные и пользовательские интервалы списаний.
-- Предоплата на несколько периодов, включая отдельную акционную сумму без изменения обычной цены подписки.
-- Основная валюта пользователя и пересчёт расходов из других валют.
-- Аналитика по месяцам, категориям и крупным расходам.
-- Push- и Telegram-напоминания.
-- Синхронизация данных между вебом и Android.
-- Вход через Google, GitHub или Telegram.
-
-## Интерфейс
-
-Все изображения ниже сделаны на демонстрационных данных и не содержат пользовательской информации.
-
-### Веб
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%"><img src="media/web-today.png" alt="Главный экран SubsTrack" width="100%" /></td>
-    <td align="center" width="50%"><img src="media/web-calendar.png" alt="Календарь платежей SubsTrack" width="100%" /></td>
-  </tr>
-  <tr><td align="center"><sub>Сегодня и платежи месяца</sub></td><td align="center"><sub>Календарь платежей</sub></td></tr>
-  <tr>
-    <td align="center"><img src="media/web-subscriptions.png" alt="Список подписок SubsTrack" width="100%" /></td>
-    <td align="center"><img src="media/web-insights.png" alt="Аналитика SubsTrack" width="100%" /></td>
-  </tr>
-  <tr><td align="center"><sub>Подписки, аккаунты и категории</sub></td><td align="center"><sub>Аналитика расходов</sub></td></tr>
-</table>
-
-### Android — светлая тема
-
-<table align="center">
-  <tr>
-    <td align="center"><img src="media/android-today.png" alt="SubsTrack для Android — сегодня" width="290" /></td>
-    <td align="center"><img src="media/android-calendar.png" alt="SubsTrack для Android — календарь" width="290" /></td>
-    <td align="center"><img src="media/android-subscriptions.png" alt="SubsTrack для Android — подписки" width="290" /></td>
-  </tr>
-  <tr><td align="center"><sub>Сегодня</sub></td><td align="center"><sub>Календарь</sub></td><td align="center"><sub>Подписки</sub></td></tr>
-  <tr>
-    <td align="center"><img src="media/android-insights.png" alt="SubsTrack для Android — аналитика" width="290" /></td>
-    <td align="center"><img src="media/android-settings.png" alt="SubsTrack для Android — настройки" width="290" /></td>
-    <td></td>
-  </tr>
-  <tr><td align="center"><sub>Аналитика</sub></td><td align="center"><sub>Настройки</sub></td><td></td></tr>
-</table>
-
-### Android — тёмная тема
-
-<table align="center">
-  <tr>
-    <td align="center"><img src="media/android-dark-today.png" alt="SubsTrack для Android — тёмный главный экран" width="290" /></td>
-    <td align="center"><img src="media/android-dark-calendar.png" alt="SubsTrack для Android — тёмный календарь" width="290" /></td>
-    <td align="center"><img src="media/android-dark-subscriptions.png" alt="SubsTrack для Android — тёмный список подписок" width="290" /></td>
-  </tr>
-  <tr><td align="center"><sub>Сегодня</sub></td><td align="center"><sub>Календарь</sub></td><td align="center"><sub>Подписки</sub></td></tr>
-</table>
-
-## Установка
-
-1. Откройте [последний релиз](https://github.com/svllvsxprod/substrack-releases/releases/latest).
-2. Скачайте `SubsTrack-0.1.12-sideload.apk`.
-3. Откройте APK на Android-устройстве и подтвердите установку из выбранного источника.
-4. При первом запуске разрешите уведомления, если хотите получать напоминания.
-
-Требуется Android 7.0 или новее. Версия 0.1.12 сохраняет прежнюю подпись. Устанавливайте обновление поверх существующего приложения: не удаляйте его и не очищайте данные. Веб-версия доступна на [substrack.top](https://substrack.top).
-
-Контрольная сумма APK опубликована рядом с файлом релиза и в `SubsTrack-0.1.12-sideload.apk.sha256`. Новое в 0.1.12 и границы проверки описаны в [истории выпусков](RELEASE_NOTES.md).
-
-## Данные и приватность
-
-- Авторизация выполняется через Google, GitHub или Telegram; SubsTrack не получает пароль от этих сервисов.
-- Данные аккаунта синхронизируются с сервером SubsTrack по защищённому соединению.
-- Напоминания можно настроить или отключить в любой момент.
-- [Политика конфиденциальности](https://substrack.top/privacy) и [условия использования](https://substrack.top/terms) опубликованы на сайте.
-
-## О репозитории
-
-Этот публичный репозиторий предназначен только для готовых сборок, описаний релизов и скриншотов. Исходный код SubsTrack здесь не публикуется.
-
-Нашли ошибку или хотите предложить функцию? Создайте [Issue](https://github.com/svllvsxprod/substrack-releases/issues) или напишите в [Telegram](https://t.me/svllvsxprod).
