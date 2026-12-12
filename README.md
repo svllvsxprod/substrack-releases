@@ -5,7 +5,7 @@
 
 В одном календаре видно, что уже оплачено, сколько осталось до конца месяца и какие подписки скоро продлятся. Добавляйте связь, аренду серверов, стриминги и другие регулярные расходы. Карта и доступ к банковскому счёту не нужны.
 
-**[Скачать APK для Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.0/SubsTrack-1.0.0-sideload.apk)** · [Последний релиз](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Открыть веб-версию](https://substrack.top/) · [Поддержка](https://substrack.top/support)
+**[Скачать APK для Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.1/SubsTrack-1.0.1-sideload.apk)** · [Последний релиз](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Открыть веб-версию](https://substrack.top/) · [Поддержка](https://substrack.top/support)
 
 | Сегодня | Подписки | Расходы |
 |:---:|:---:|:---:|
@@ -45,7 +45,7 @@
 
 Снимки сделаны на демонстрационных данных. В этом репозитории публикуются сборки Android. Оформление оплаты в трекере не списывает деньги и не продлевает услугу у поставщика.
 
-[Что нового](RELEASE_NOTES.md) · [Конфиденциальность](https://substrack.top/privacy) · [Условия](https://substrack.top/terms) · [Сообщить о проблеме](https://github.com/svllvsxprod/substrack-releases/issues)
+[Экран входа](media/1.0/android-signin.png) · [Что нового](RELEASE_NOTES.md) · [Конфиденциальность](https://substrack.top/privacy) · [Условия](https://substrack.top/terms) · [Сообщить о проблеме](https://github.com/svllvsxprod/substrack-releases/issues)
 
 <table align="center">
   <tr>

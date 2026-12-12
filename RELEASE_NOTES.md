@@ -1,3 +1,18 @@
+# SubsTrack 1.0.1 · Android 9+
+
+- После выбора аккаунта Google или Apple нажмите «Открыть SubsTrack» в браузере. Кнопка возвращает в приложение. Повторное открытие страницы не отправит запрос провайдеру ещё раз.
+- Устаревшая ссылка теперь показывает инструкцию. Если предыдущая попытка завершилась ошибкой, начните вход заново из приложения.
+- Обновили фирменные кнопки Apple и Google. Для заголовков используется Onest, для сумм, полей и меню — Inter с табличными цифрами.
+
+В версии 1.0.0 можно проверить обновление в меню или на экране входа. Если у вас 0.1.x, скачайте APK и установите поверх предыдущей версии.
+
+## English
+
+Tap Open SubsTrack in the browser after choosing your Google or Apple account. Restart sign-in from the app if an earlier link expired. This release adds branded sign-in buttons and consistent Onest and Inter typography throughout the Android app.
+
+SHA-256
+`8052ff93abfff8548e4ec233aeb4516c9076373630142e7132f7e1b612498619`
+
 # SubsTrack 1.0.0 · Android 9+
 
 - Нативное приложение Android с календарём, сводкой месяца и четырьмя темами.
