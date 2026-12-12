@@ -1,10 +1,16 @@
-# substrack 1.0.3 · Android 9+
+# substrack 1.0.4 · Android 9+
 
-- Панель навигации теперь плавает над списком. При прокрутке карточки видны за ней, а последнюю строку можно поднять выше панели.
-- Дату курса и ссылку на источник перенесли в конец настроек. В карточках остаются исходная цена и сумма в выбранной валюте. Если курс устарел или недоступен, приложение предупредит об этом.
+- Проведите по неоплаченному платежу вправо, чтобы открыть кнопку «Оплачено». Длинный свайп сразу ставит отметку.
+- В течение пяти секунд её можно отменить. Суммы обновятся автоматически.
+- Касание по-прежнему открывает карточку подписки. Свайп меняет только запись в трекере. Деньги не списываются.
 
-Установите APK поверх предыдущей версии. Проверить наличие обновлений можно в меню или на экране входа.
+- При новом запуске приложение само проверит наличие обновлений. Кнопка «Позже» откладывает напоминание об этой версии на сутки.
+- В окне обновления и других диалогах добавлены отступы и прокрутка для небольших экранов.
+
+Установите 1.0.4 поверх текущей версии. Если предложение ещё не появилось, запустите проверку в настройках.
 
 ## English
 
-The navigation bar floats over the scrolling list and leaves room to reach the final row. The exchange rate date and source now appear once in settings. Original prices, converted amounts and rate warnings stay visible where needed.
+Swipe right on an outstanding payment to reveal the paid button. A longer swipe marks it paid immediately. Undo is available for five seconds. Tap as usual for details. Marking a payment only updates your tracker and does not transfer money.
+
+The app checks for newer versions on cold start. Choose Later to postpone that version for a day. Dialogs now have more space between controls and scroll on small screens.
