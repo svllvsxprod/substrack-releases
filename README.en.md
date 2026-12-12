@@ -1,15 +1,19 @@
 <p align="center"><a href="README.md">Русский</a> · <b>English</b></p>
-<p align="center"><img src="media/1.0/app.png" width="92" alt="SubsTrack"></p>
+<p align="center"><img src="media/1.0/app.png" width="92" alt="substrack"></p>
 
-# SubsTrack
+# substrack
 
 See what you’ve paid, what’s due next and how much is left this month. Track subscriptions and recurring bills without sharing bank or card details.
 
-**[Download the APK for Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.1/SubsTrack-1.0.1-sideload.apk)** · [Latest release](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Web app](https://substrack.top/) · [Support](https://substrack.top/support)
+**[Download the APK for Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.2/SubsTrack-1.0.2-sideload.apk)** · [Latest release](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Web app](https://substrack.top/) · [Support](https://substrack.top/support)
 
 | Today | Subscriptions | Spending |
 |:---:|:---:|:---:|
 | ![Today](media/1.0/android-today.png) | ![Accounts](media/1.0/android-subscriptions.png) | ![Spending](media/1.0/android-expenses.png) |
+
+| Payment details | Edit subscription | Pay in advance |
+|:---:|:---:|:---:|
+| ![Payment details](media/1.0/android-detail.png) | ![Edit subscription](media/1.0/android-editor.png) | ![Pay in advance](media/1.0/android-prepayment.png) |
 
 ## Features
 
@@ -23,7 +27,7 @@ See what you’ve paid, what’s due next and how much is left this month. Track
 
 Open the signed APK and confirm installation. Install over the previous version. Users of 0.1.x need to download this build manually and sign in again. Telegram and GitHub sign-in have been retired.
 
-Starting with 1.0.0, SubsTrack checks GitHub for stable releases on launch. Check manually from the menu or sign-in screen. The app checks the APK hash and signing certificate. Confirm installation in Android. If prompted to allow this source, return to SubsTrack and tap Install.
+Starting with 1.0.0, substrack checks GitHub for stable releases on launch. Check manually from the menu or sign-in screen. The app checks the APK hash and signing certificate. Confirm installation in Android. If prompted to allow this source, return to substrack and tap Install.
 
 ## Web app
 

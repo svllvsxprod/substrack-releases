@@ -1,15 +1,19 @@
 <p align="center"><b>Русский</b> · <a href="README.en.md">English</a></p>
-<p align="center"><img src="media/1.0/app.png" width="92" alt="SubsTrack"></p>
+<p align="center"><img src="media/1.0/app.png" width="92" alt="substrack"></p>
 
-# SubsTrack
+# substrack
 
 В одном календаре видно, что уже оплачено, сколько осталось до конца месяца и какие подписки скоро продлятся. Добавляйте связь, аренду серверов, стриминги и другие регулярные расходы. Карта и доступ к банковскому счёту не нужны.
 
-**[Скачать APK для Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.1/SubsTrack-1.0.1-sideload.apk)** · [Последний релиз](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Открыть веб-версию](https://substrack.top/) · [Поддержка](https://substrack.top/support)
+**[Скачать APK для Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.2/SubsTrack-1.0.2-sideload.apk)** · [Последний релиз](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Открыть веб-версию](https://substrack.top/) · [Поддержка](https://substrack.top/support)
 
 | Сегодня | Подписки | Расходы |
 |:---:|:---:|:---:|
 | ![Оплаты за месяц](media/1.0/android-today.png) | ![Сервисы и аккаунты](media/1.0/android-subscriptions.png) | ![Расходы по стоимости](media/1.0/android-expenses.png) |
+
+| Карточка платежа | Изменение подписки | Предоплата |
+|:---:|:---:|:---:|
+| ![Карточка платежа](media/1.0/android-detail.png) | ![Изменение подписки](media/1.0/android-editor.png) | ![Предоплата](media/1.0/android-prepayment.png) |
 
 ## Что умеет приложение
 
@@ -25,7 +29,7 @@
 
 Скачайте APK из [Releases](https://github.com/svllvsxprod/substrack-releases/releases/latest), откройте файл и подтвердите установку. Если на устройстве уже есть предыдущая версия, установите новую поверх неё. При переходе с 0.1.x потребуется вручную скачать APK и войти через Google или Apple. Вход через Telegram и GitHub больше не поддерживается.
 
-Начиная с 1.0.0 приложение при открытии проверяет стабильные выпуски на GitHub и предлагает обновление. Проверить вручную можно в меню или на экране входа. После загрузки SubsTrack сверит контрольную сумму и подпись. Android запросит подтверждение установки. Если система попросит разрешить установку из этого источника, после выбора вернитесь в приложение и нажмите «Установить».
+Начиная с 1.0.0 приложение при открытии проверяет стабильные выпуски на GitHub и предлагает обновление. Проверить вручную можно в меню или на экране входа. После загрузки substrack сверит контрольную сумму и подпись. Android запросит подтверждение установки. Если система попросит разрешить установку из этого источника, после выбора вернитесь в приложение и нажмите «Установить».
 
 ## В браузере
 
@@ -51,7 +55,7 @@
   <tr>
     <td align="center" width="760">
       <h3>Поддержите разработку</h3>
-      <p>Поддержка помогает оплачивать сервер и выпускать новые версии SubsTrack.</p>
+      <p>Поддержка помогает оплачивать сервер и выпускать новые версии substrack.</p>
       <table align="center">
         <tr>
           <td align="center" width="350"><a href="https://t.me/tribute/app?startapp=dK9j"><img src="media/support/support-tribute.svg" width="340" alt="Поддержать через Tribute" /></a></td>
