@@ -1,13 +1,13 @@
-# substrack 1.0.7 · Android 9+
+# substrack 1.0.8 · Android 9+
 
-В «Подписках» и поиске можно прокрутить весь список без кнопки «Показать ещё».
+Приложение и виджет теперь учитывают курсы валют, которые вы задали в настройках [веб-версии](https://substrack.top/).
 
-- По умолчанию подписки идут по дате платежа. Чтобы быстрее найти сервис, выберите «По названию».
-- Выберите «По месяцам» или «По категориям», чтобы увидеть разделы с количеством подписок. «Без групп» вернёт единый список.
-- Приложение запоминает выбор на этом устройстве. Даты и отметки об оплате остаются прежними.
+Например, если вы указали 95,50 ₽ за доллар, подписка за 10 $ попадёт в итог как 955 ₽. После синхронизации ваш курс работает и без подключения к сети. Автоматическое обновление курсов его не заменит.
 
-Установите 1.0.7 поверх текущей версии. Проверить обновления можно в меню или на экране входа.
+Для других валютных пар по-прежнему действуют автоматические курсы. Исходные цены и история оплат сохраняются.
+
+Установите 1.0.8 поверх текущей версии. Проверить обновления можно в меню или на экране входа.
 
 ## English
 
-Scroll through all subscriptions and search results without tapping “Show more”. Sort by payment date or name, and group by month or category to see counts for each section. The app remembers your choices on this device. Payment dates and history stay unchanged.
+The Android app and widget now use the custom exchange rates you set on the [website](https://substrack.top/). Once synced, your rates work offline. Automatic updates apply to other currency pairs and leave your custom rates intact. Original prices and payment history stay unchanged.
