@@ -1,10 +1,9 @@
-# substrack 1.0.5 · Android 9+
+# substrack 1.0.6 · Android 9+
 
-- Подписки со ссылкой на spaceship.com теперь показывают значок Spaceship, даже если в названии указан ваш домен.
-- У Nintendo появился фирменный значок Nintendo Switch 2. Оба значка доступны без подключения к интернету.
+Значок Spaceship теперь отображается целиком на прозрачном фоне в списке подписок и в карточке платежа. Изменение работает во всех четырёх темах.
 
-Установите 1.0.5 поверх текущей версии. Проверить обновления можно в меню или на экране входа.
+Установите 1.0.6 поверх текущей версии. Проверить обновления можно в меню или на экране входа.
 
 ## English
 
-Subscriptions linked to spaceship.com now show the Spaceship icon even when you use your own domain as the subscription name. Nintendo entries now use the Nintendo Switch 2 logo. Both icons work offline.
+The full Spaceship icon now appears on a transparent background in the subscription list and payment details across all four themes.
