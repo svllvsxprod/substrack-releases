@@ -5,7 +5,7 @@
 
 See what you’ve paid, what’s due next and how much is left this month. Track subscriptions and recurring bills without sharing bank or card details.
 
-**[Download the APK for Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.10/SubsTrack-1.0.10-sideload.apk)** · [Latest release](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Web app](https://substrack.top/) · [Support](https://substrack.top/support)
+**[Download the APK for Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.11/SubsTrack-1.0.11-sideload.apk)** · [Latest release](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Web app](https://substrack.top/) · [Support](https://substrack.top/support)
 
 | Today | Subscriptions | Spending |
 |:---:|:---:|:---:|
