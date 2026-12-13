@@ -5,7 +5,7 @@
 
 See what you’ve paid, what’s due next and how much is left this month. Track subscriptions and recurring bills without sharing bank or card details.
 
-**[Download the APK for Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.6/SubsTrack-1.0.6-sideload.apk)** · [Latest release](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Web app](https://substrack.top/) · [Support](https://substrack.top/support)
+**[Download the APK for Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.7/SubsTrack-1.0.7-sideload.apk)** · [Latest release](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Web app](https://substrack.top/) · [Support](https://substrack.top/support)
 
 | Today | Subscriptions | Spending |
 |:---:|:---:|:---:|
@@ -18,6 +18,7 @@ See what you’ve paid, what’s due next and how much is left this month. Track
 ## Features
 
 - Track separate accounts for one service, overdue bills and upcoming payments.
+- See all subscriptions in one list. Sort by date or name, and group by month or category.
 - Schedule renewals monthly, annually or every N days. Choose a custom prepayment total and term without changing the regular price.
 - Keep original prices and see estimated totals in one currency.
 - Turn on reminders for 10 am local time. Export and import the subscription list as JSON. Payment history stays out of this file.

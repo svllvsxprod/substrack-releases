@@ -1,9 +1,13 @@
-# substrack 1.0.6 · Android 9+
+# substrack 1.0.7 · Android 9+
 
-Значок Spaceship теперь отображается целиком на прозрачном фоне в списке подписок и в карточке платежа. Изменение работает во всех четырёх темах.
+В «Подписках» и поиске можно прокрутить весь список без кнопки «Показать ещё».
 
-Установите 1.0.6 поверх текущей версии. Проверить обновления можно в меню или на экране входа.
+- По умолчанию подписки идут по дате платежа. Чтобы быстрее найти сервис, выберите «По названию».
+- Выберите «По месяцам» или «По категориям», чтобы увидеть разделы с количеством подписок. «Без групп» вернёт единый список.
+- Приложение запоминает выбор на этом устройстве. Даты и отметки об оплате остаются прежними.
+
+Установите 1.0.7 поверх текущей версии. Проверить обновления можно в меню или на экране входа.
 
 ## English
 
-The full Spaceship icon now appears on a transparent background in the subscription list and payment details across all four themes.
+Scroll through all subscriptions and search results without tapping “Show more”. Sort by payment date or name, and group by month or category to see counts for each section. The app remembers your choices on this device. Payment dates and history stay unchanged.
