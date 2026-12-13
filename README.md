@@ -5,7 +5,7 @@
 
 В одном календаре видно, что уже оплачено, сколько осталось до конца месяца и какие подписки скоро продлятся. Добавляйте связь, аренду серверов, стриминги и другие регулярные расходы. Карта и доступ к банковскому счёту не нужны.
 
-**[Скачать APK для Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.9/SubsTrack-1.0.9-sideload.apk)** · [Последний релиз](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Открыть веб-версию](https://substrack.top/) · [Поддержка](https://substrack.top/support)
+**[Скачать APK для Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.10/SubsTrack-1.0.10-sideload.apk)** · [Последний релиз](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Открыть веб-версию](https://substrack.top/) · [Поддержка](https://substrack.top/support)
 
 | Сегодня | Подписки | Расходы |
 |:---:|:---:|:---:|
