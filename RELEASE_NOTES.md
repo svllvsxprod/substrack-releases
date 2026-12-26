@@ -1,11 +1,9 @@
-# substrack 1.0.17 · Android 9+
+# substrack 1.0.18 · Android 9+
 
-- Исправили форму кольцевой диаграммы в разделе «Расходы». Теперь толщина кольца одинакова по всей окружности.
-- В окне обновления и на экране «Сегодня» убрали лишнюю точку в конце полосы прогресса.
+В разделе «Расходы» выровняли промежутки между секторами диаграммы. Теперь их ширина одинаковая у внутреннего и внешнего края кольца. Суммы и доли платежей не изменились.
 
-Установите 1.0.17 поверх текущей версии. Проверить обновления можно в меню или на экране входа.
+Установите 1.0.18 поверх текущей версии. Проверить обновления можно в меню или на экране входа.
 
 ## English
 
-- The spending chart now has a uniform ring width and smooth segment edges.
-- Removed the extra dot at the end of the update and monthly payment progress bars.
+The gaps between sections of the spending chart now stay the same width from the inner edge to the outer edge. Totals and percentages are unchanged.
