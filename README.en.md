@@ -5,20 +5,26 @@
 
 See what you’ve paid, what’s due next and how much is left this month. Track subscriptions and recurring bills without sharing bank or card details.
 
-**[Download the APK for Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.15/SubsTrack-1.0.15-sideload.apk)** · [Latest release](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Web app](https://substrack.top/) · [Support](https://substrack.top/support)
+**[Download the APK for Android 9+](https://github.com/svllvsxprod/substrack-releases/releases/download/v1.0.16/SubsTrack-1.0.16-sideload.apk)** · [Latest release](https://github.com/svllvsxprod/substrack-releases/releases/latest) · [Web app](https://substrack.top/) · [Support](https://substrack.top/support)
 
 | Today | Subscriptions | Spending |
 |:---:|:---:|:---:|
-| ![Today](media/1.0/android-today.png) | ![Accounts](media/1.0/android-subscriptions.png) | ![Spending](media/1.0/android-expenses.png) |
+| ![Today](media/1.0/android-today.png) | ![Accounts](media/1.0/android-subscriptions.png) | ![Spending by category](media/1.0/android-expenses.png) |
 
 | Payment details | Edit subscription | Pay in advance |
 |:---:|:---:|:---:|
 | ![Payment details](media/1.0/android-detail.png) | ![Edit subscription](media/1.0/android-editor.png) | ![Pay in advance](media/1.0/android-prepayment.png) |
 
+## Where your money goes
+
+See the full month including upcoming bills, or switch to paid only. The chart shows each category, payment method or currency as a share of the total. Tap a group to see its payments, largest first.
+
+[By payment method](media/1.0/android-payment-methods.png) · [By currency](media/1.0/android-currencies.png)
+
 ## Features
 
 - Track separate accounts for one service, overdue bills and upcoming payments.
-- See all subscriptions in one list. Sort by date or name, and group by month or category.
+- See all subscriptions in one list. Sort by date, name or amount. Group by month, category or payment method.
 - Schedule renewals monthly, annually or every N days. Choose a custom prepayment total and term without changing the regular price.
 - Keep original prices and view totals in your main currency. Set custom rates on the website or use automatic rates.
 - Turn on reminders for 10 am local time. Export and import the subscription list as JSON. Payment history stays out of this file.
